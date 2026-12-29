@@ -664,10 +664,10 @@ html, body { overflow-x: clip; }
 }
 .site-jump a {
     padding-block: 0.55rem;
-    border-bottom: 2px solid transparent;
+    transition: color 180ms ease;
 }
 .site-jump a:hover,
-.site-jump a[aria-current="location"] { border-bottom-color: var(--yellow); }
+.site-jump a:focus-visible { color: var(--yellow); }
 .drawer-links { display: grid; }
 .drawer-links a {
     padding: 0.65rem 0.85rem;
@@ -867,6 +867,7 @@ html, body { overflow-x: clip; }
     to { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
+    .site-jump a { transition: none; }
     .hero > .container > *, .project-hero > .container > *,
     .timeline-item.is-revealed .timeline-dot, .professional-project .walkthrough-panel.is-switching { animation: none; }
     .portfolio-home .project-card .card-img-top,
