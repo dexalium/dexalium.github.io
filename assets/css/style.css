@@ -533,9 +533,18 @@ footer{ background:transparent; color:var(--muted); }
     }
 }
 
-.professional-wordmark {
+.professional-mark {
+    --mark-size: clamp(5.5rem, 9vw, 7rem);
+    width: var(--mark-size);
+    height: var(--mark-size);
+    object-fit: contain;
+}
+.professional-mark-icon {
+    display: grid;
+    place-items: center;
     color: #fff;
-    font: 700 clamp(2rem, 5vw, 3.5rem) "Source Serif 4", Georgia, serif;
+    font-size: calc(var(--mark-size) * 0.88);
+    line-height: 1;
 }
 .professional-card .card-img-top { object-position: left top; }
 .professional-card .card-content {
@@ -695,6 +704,13 @@ html, body { overflow-x: clip; }
     .portfolio-home .project-card { min-height: clamp(19rem, 105vw, 27rem); }
     .portfolio-home .project-card .card-overlay { opacity: 0; }
     .portfolio-home .project-card .card-content { opacity: 1; transform: none; }
+    .portfolio-home .professional-card .card-overlay {
+        inset: 0 0 auto;
+        height: 41%;
+        opacity: 1;
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.52), transparent);
+    }
+    .portfolio-home .professional-mark { --mark-size: 4.5rem; }
 }
 @media (max-width: 767px) {
     .portfolio-home .hero { min-height: 68vh; min-height: 68svh; padding-block: 2.75rem; }
