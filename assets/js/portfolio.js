@@ -60,13 +60,14 @@ if (document.body.classList.contains('portfolio-home')) {
         reveal.unobserve(target);
         if (reducedMotion.matches) return;
         target.classList.add('is-revealed');
-        target.querySelector('.timeline-card').animate(
+        const card = target.querySelector('.timeline-card') || target;
+        card.animate(
           [{ opacity: 0.68, translate: '0 0.45rem' }, { opacity: 1, translate: '0 0' }],
           { duration: 410, easing: 'cubic-bezier(0.2, 0.75, 0.25, 1)' },
         );
       });
     }, { threshold: 0.18 });
-    document.querySelectorAll('.timeline-item').forEach((item) => reveal.observe(item));
+    document.querySelectorAll('.timeline-item, .portfolio-skill-card').forEach((item) => reveal.observe(item));
   }
 }
 
