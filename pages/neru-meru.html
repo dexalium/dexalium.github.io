@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#702963">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="../assets/css/style.css?v=2">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3">
 <meta name="description" content="Responsive storefront and shopping flow for a pet-products retailer.">
 <link rel="canonical" href="https://dexalium.github.io/pages/neru-meru.html">
 <meta property="og:type" content="website">
@@ -27,18 +27,24 @@
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body class="no-underline">
+  <a class="visually-hidden-focusable portfolio-skip" href="#main">Skip to content</a>
 
-  <nav class="navbar navbar-dark bg-primary sticky">
+  <nav class="navbar navbar-dark bg-primary sticky-top" aria-label="Site navigation">
     <div class="container-fluid px-3">
       <a class="navbar-link-home" href="../index.html#home" title="Home">
         <i class="bi bi-house-fill" aria-hidden="true"></i>
         <span class="visually-hidden">Home</span>
       </a>
 
-      <button class="btn btn-light d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu">
+      <button class="btn btn-light d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
         <i class="bi bi-list" aria-hidden="true"></i>
       </button>
 
+      <div class="site-jump d-none d-lg-flex" aria-label="Page sections">
+        <a data-section-link href="../index.html#selected-work">Work</a>
+        <a data-section-link href="../index.html#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
       <div class="navbar-brand-center fw-bold">Το Χαρτοφυλάκιό μου</div>
 
       <div class="navbar-socials-right d-none d-lg-flex align-items-center">
@@ -56,18 +62,26 @@
         </a>
       </div>
 
+
+    </div>
+  </nav>
+
       <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
         <div class="offcanvas-header">
           <div id="mobileMenuLabel" class="offcanvas-brand">Το Χαρτοφυλάκιό μου</div>
           <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
         <div class="offcanvas-body">
-          <div class="d-flex flex-column gap-2">
-            <a class="offcanvas-social d-flex align-items-center gap-2" href="../index.html" >
-              <i class="bi bi-arrow-left" aria-hidden="true"></i>
-              <span>Back to Home</span>
-            </a>
-            <a class="offcanvas-social d-flex align-items-center gap-2" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
+        <nav class="drawer-links mb-4" aria-label="Portfolio sections">
+          <a data-section-link href="../index.html#selected-work">Professional Projects</a>
+          <a data-section-link href="../index.html#about">About</a>
+          <a data-section-link href="../index.html#experience">Experience</a>
+          <a data-section-link href="../index.html#projects">Academic Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="../documents/CV%20Gabriello%20Sabian%20Breyken%20Bangun.pdf">Résumé</a>
+        </nav>
+        <div class="d-flex flex-column gap-2">
+          <a class="offcanvas-social d-flex align-items-center gap-2" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
               <i class="bi bi-linkedin" aria-hidden="true"></i>
               <span>LinkedIn</span>
             </a>
@@ -83,9 +97,6 @@
         </div>
       </div>
 
-    </div>
-  </nav>
-
   <header class="project-hero text-center text-white d-flex align-items-center" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.68), rgba(0,0,0,0.58)), url('../assets/images/neru-meru/nm-project-hero.png');">
     <div class="container">
       <h1 class="display-4">Neru Meru E-commerce</h1>
@@ -94,7 +105,7 @@
     </div>
   </header>
 
-  <main class="container project-main">
+  <main id="main" tabindex="-1" class="container project-main">
 
     <section class="project-section mb-5">
       <h2>Overview</h2>
@@ -177,7 +188,7 @@
 
     <section class="project-section mb-5 gallery-section">
       <h2>Gallery</h2>
-      <div id="galleryCarousel" class="carousel slide gallery-carousel" data-bs-ride="false">
+      <div id="galleryCarousel" class="carousel slide carousel-fade gallery-carousel" role="region" aria-roledescription="carousel" aria-label="Project media" tabindex="0" data-bs-ride="false">
 
         <div class="carousel-inner">
 
@@ -248,7 +259,6 @@
           <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
           <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
           <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
-          <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
         </div>
       </div>
     </section>
@@ -266,7 +276,7 @@
 
   </main>
 
-  <footer class="site-footer bg-light py-4">
+  <footer id="contact" class="site-footer bg-light py-4">
     <div class="container">
       <h3 class="mb-4">Contacts</h3>
       <div class="row align-items-center">
@@ -281,6 +291,6 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/portfolio.js?v=3"></script>
 </body>
 </html>

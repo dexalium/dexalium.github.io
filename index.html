@@ -13,7 +13,7 @@
 	<meta name="theme-color" content="#702963">
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-	<link rel="stylesheet" href="assets/css/style.css?v=2">
+	<link rel="stylesheet" href="assets/css/style.css?v=3">
 <meta name="description" content="Selected work by Gabriello Bangun across employee training, hotel operations, and event software.">
 <link rel="canonical" href="https://dexalium.github.io/">
 <meta property="og:type" content="website">
@@ -27,20 +27,25 @@
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body>
+<body class="portfolio-home">
+  <a class="visually-hidden-focusable portfolio-skip" href="#main">Skip to content</a>
 
-	<nav class="navbar navbar-dark bg-primary sticky-top">
+	<nav class="navbar navbar-dark bg-primary sticky-top" aria-label="Site navigation">
 		<div class="container-fluid px-3">
 			<a class="navbar-link-home" href="#home" title="Home">
 				<i class="bi bi-house-fill" aria-hidden="true"></i>
 				<span class="visually-hidden">Home</span>
 			</a>
 
-			<!-- Mobile toggler: visible on small screens -->
-			<button class="btn btn-light d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu">
+			<button class="btn btn-light d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
 				<i class="bi bi-list" aria-hidden="true"></i>
 			</button>
 
+			<div class="site-jump d-none d-lg-flex" aria-label="Page sections">
+        <a data-section-link href="#selected-work">Work</a>
+        <a data-section-link href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
 			<div class="navbar-brand-center fw-bold">Το Χαρτοφυλάκιό μου</div>
 
 			<!-- Desktop social icons (hidden on small screens) -->
@@ -59,15 +64,26 @@
 				</a>
 			</div>
 
-			<!-- Offcanvas mobile menu -->
+
+		</div>
+	</nav>
+
 			<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
 				<div class="offcanvas-header">
 					<div id="mobileMenuLabel" class="offcanvas-brand">Το Χαρτοφυλάκιό μου</div>
 					<button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
 				</div>
 				<div class="offcanvas-body">
-					<div class="d-flex flex-column gap-2">
-						<a class="offcanvas-social d-flex align-items-center gap-2" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
+        <nav class="drawer-links mb-4" aria-label="Portfolio sections">
+          <a data-section-link href="#selected-work">Professional Projects</a>
+          <a data-section-link href="#about">About</a>
+          <a data-section-link href="#experience">Experience</a>
+          <a data-section-link href="#projects">Academic Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="documents/CV%20Gabriello%20Sabian%20Breyken%20Bangun.pdf">Résumé</a>
+        </nav>
+        <div class="d-flex flex-column gap-2">
+          <a class="offcanvas-social d-flex align-items-center gap-2" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
 							<i class="bi bi-linkedin" aria-hidden="true"></i>
 							<span>LinkedIn</span>
 						</a>
@@ -79,11 +95,9 @@
 							<i class="bi bi-instagram" aria-hidden="true"></i>
 							<span>Instagram</span>
 						</a>
-				</div>
-			</div>
-
-		</div>
-	</nav>
+        </div>
+      </div>
+    </div>
 
 	<header id="home" class="hero text-center text-white d-flex align-items-center">
 		<div class="container">
@@ -93,7 +107,49 @@
 		</div>
 	</header>
 
-	<main class="container">
+	<main id="main" tabindex="-1" class="container">
+
+    <section id="selected-work" class="page-section" aria-labelledby="selected-work-title">
+      <h2 class="mb-4" id="selected-work-title">Professional Projects</h2>
+      <div class="row g-0">
+        <div class="col-12 col-md-6 col-lg-4 p-0">
+          <article class="card project-card professional-card h-100">
+            <img loading="lazy" decoding="async" src="assets/images/work/learnflo-studio.webp" class="card-img-top" alt="">
+            <div class="card-overlay" aria-hidden="true"><span class="professional-wordmark">LearnFlo</span></div>
+            <div class="card-content">
+              <h3 class="card-title">LearnFlo</h3>
+              <p class="card-text">HR course authoring, employee training, and reporting.</p>
+              <div class="tech-row"><span class="tech-badge">React</span><span class="tech-badge">Flutter</span><span class="tech-badge">FastAPI</span></div>
+              <a href="pages/learnflo.html" class="btn btn-outline-primary stretched-link" aria-label="Open LearnFlo">Open</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 p-0">
+          <article class="card project-card professional-card h-100">
+            <img loading="lazy" decoding="async" src="assets/images/work/offersflo-brief.webp" class="card-img-top" alt="">
+            <div class="card-overlay" aria-hidden="true"><span class="professional-wordmark">OffersFlo</span></div>
+            <div class="card-content">
+              <h3 class="card-title">OffersFlo</h3>
+              <p class="card-text">Promotion requests, reviews, and artwork handoff.</p>
+              <div class="tech-row"><span class="tech-badge">Next.js</span><span class="tech-badge">TypeScript</span></div>
+              <a href="pages/offersflo.html" class="btn btn-outline-primary stretched-link" aria-label="Open OffersFlo">Open</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 p-0">
+          <article class="card project-card professional-card h-100">
+            <img loading="lazy" decoding="async" src="assets/images/work/capflo-kiosk.webp" class="card-img-top" alt="">
+            <div class="card-overlay" aria-hidden="true"><span class="professional-wordmark">CapFlo</span></div>
+            <div class="card-content">
+              <h3 class="card-title">CapFlo</h3>
+              <p class="card-text">Guided group photos, review, and event delivery.</p>
+              <div class="tech-row"><span class="tech-badge">React</span><span class="tech-badge">TypeScript</span></div>
+              <a href="pages/capflo.html" class="btn btn-outline-primary stretched-link" aria-label="Open CapFlo">Open</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
 		<section id="about" class="page-section">
 			<div class="row gy-4 align-items-start">
@@ -243,57 +299,15 @@
 			</div>
 		</section>
 
-    <section id="selected-work" class="page-section" aria-labelledby="selected-work-title">
-      <h2 class="mb-4" id="selected-work-title">Professional Projects</h2>
-      <div class="row g-0">
-        <div class="col-12 col-md-6 col-lg-4 p-0">
-          <article class="card project-card professional-card h-100">
-            <img src="assets/images/work/learnflo-studio.webp" class="card-img-top" alt="" loading="lazy" decoding="async">
-            <div class="card-overlay" aria-hidden="true"><span class="professional-wordmark">LearnFlo</span></div>
-            <div class="card-content">
-              <h3 class="card-title">LearnFlo</h3>
-              <p class="card-text">HR course authoring, employee training, and reporting.</p>
-              <div class="tech-row"><span class="tech-badge">React</span><span class="tech-badge">Flutter</span><span class="tech-badge">FastAPI</span></div>
-              <a href="pages/learnflo.html" class="btn btn-outline-primary stretched-link" aria-label="Open LearnFlo">Open</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 p-0">
-          <article class="card project-card professional-card h-100">
-            <img src="assets/images/work/offersflo-brief.webp" class="card-img-top" alt="" loading="lazy" decoding="async">
-            <div class="card-overlay" aria-hidden="true"><span class="professional-wordmark">OffersFlo</span></div>
-            <div class="card-content">
-              <h3 class="card-title">OffersFlo</h3>
-              <p class="card-text">Promotion requests, reviews, and artwork handoff.</p>
-              <div class="tech-row"><span class="tech-badge">Next.js</span><span class="tech-badge">TypeScript</span></div>
-              <a href="pages/offersflo.html" class="btn btn-outline-primary stretched-link" aria-label="Open OffersFlo">Open</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 p-0">
-          <article class="card project-card professional-card h-100">
-            <img src="assets/images/work/capflo-kiosk.webp" class="card-img-top" alt="" loading="lazy" decoding="async">
-            <div class="card-overlay" aria-hidden="true"><span class="professional-wordmark">CapFlo</span></div>
-            <div class="card-content">
-              <h3 class="card-title">CapFlo</h3>
-              <p class="card-text">Guided group photos, review, and event delivery.</p>
-              <div class="tech-row"><span class="tech-badge">React</span><span class="tech-badge">TypeScript</span></div>
-              <a href="pages/capflo.html" class="btn btn-outline-primary stretched-link" aria-label="Open CapFlo">Open</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
 		<section id="projects" class="page-section">
 			<h2 class="mb-4">Academic Projects</h2>
 			<div class="row g-0">
 
 								<div class="col-12 col-md-6 col-lg-6 p-0">
 										<div class="card project-card h-100">
-												<img src="assets/images/neru-meru/nm-project-card-image.jpg" class="card-img-top" alt="Neru Meru">
+												<img loading="lazy" decoding="async" src="assets/images/neru-meru/nm-project-card-image.jpg" class="card-img-top" alt="Neru Meru">
 												<div class="card-overlay">
-													<img src="assets/images/neru-meru/nm-logo.png" class="overlay-logo" alt="Neru Meru logo">
+													<img loading="lazy" decoding="async" src="assets/images/neru-meru/nm-logo.png" class="overlay-logo" alt="Neru Meru logo">
 												</div>
 												<div class="card-content">
 													<h5 class="card-title">Neru Meru E-commerce</h5>
@@ -303,16 +317,16 @@
 														<span class="tech-badge css">CSS</span>
 														<span class="tech-badge js">JavaScript</span>
 													</div>
-													<a href="pages/neru-meru.html" class="btn btn-outline-primary">Open</a>
+													<a href="pages/neru-meru.html" class="btn btn-outline-primary stretched-link" aria-label="Open Neru Meru">Open</a>
 												</div>
 										</div>
 								</div>
 
 								<div class="col-12 col-md-6 col-lg-6 p-0">
 										<div class="card project-card h-100">
-												<img src="assets/images/fashion-store/fs-project-banner-image.png" class="card-img-top" alt="Clothing Retail">
+												<img loading="lazy" decoding="async" src="assets/images/fashion-store/fs-project-banner-image.png" class="card-img-top" alt="Clothing Retail">
 												<div class="card-overlay">
-													<img src="assets/images/fashion-store/fs-logo.png" class="overlay-logo" alt="Fashion Store logo">
+													<img loading="lazy" decoding="async" src="assets/images/fashion-store/fs-logo.png" class="overlay-logo" alt="Fashion Store logo">
 												</div>
 												<div class="card-content">
 													<h5 class="card-title">Clothing Retail Website</h5>
@@ -321,16 +335,16 @@
 														<span class="tech-badge php">PHP</span>
 														<span class="tech-badge mysql">MySQL</span>
 													</div>
-													<a href="pages/clothing-retail.html" class="btn btn-outline-primary">Open</a>
+													<a href="pages/clothing-retail.html" class="btn btn-outline-primary stretched-link" aria-label="Open Clothing Retail">Open</a>
 												</div>
 										</div>
 								</div>
 
 								<div class="col-12 col-md-6 col-lg-6 p-0">
 										<div class="card project-card h-100">
-												<img src="assets/images/sportify/sp-project-image-banner.png" class="card-img-top" alt="Sportify">
+												<img loading="lazy" decoding="async" src="assets/images/sportify/sp-project-image-banner.png" class="card-img-top" alt="Sportify">
 												<div class="card-overlay">
-													<img src="assets/images/sportify/sp-logo.png" class="overlay-logo" alt="Sportify logo">
+													<img loading="lazy" decoding="async" src="assets/images/sportify/sp-logo.png" class="overlay-logo" alt="Sportify logo">
 												</div>
 												<div class="card-content">
 													<h5 class="card-title">Sportify</h5>
@@ -339,16 +353,16 @@
 														<span class="tech-badge php">PHP</span>
 														<span class="tech-badge mysql">MySQL</span>
 													</div>
-													<a href="pages/sportify.html" class="btn btn-outline-primary">Open</a>
+													<a href="pages/sportify.html" class="btn btn-outline-primary stretched-link" aria-label="Open Sportify">Open</a>
 												</div>
 										</div>
 								</div>
 
 								<div class="col-12 col-md-6 col-lg-6 p-0">
 										<div class="card project-card h-100">
-												<img src="assets/images/echoes-of-lemnos/el-project-image-banner.png" class="card-img-top" alt="Farming Game">
+												<img loading="lazy" decoding="async" src="assets/images/echoes-of-lemnos/el-project-image-banner.png" class="card-img-top" alt="Farming Game">
 												<div class="card-overlay">
-													<img src="assets/images/echoes-of-lemnos/el-logo.png" class="overlay-logo" alt="Farming Game logo">
+													<img loading="lazy" decoding="async" src="assets/images/echoes-of-lemnos/el-logo.png" class="overlay-logo" alt="Farming Game logo">
 												</div>
 												<div class="card-content">
 													<h5 class="card-title">Echoes of Lemnos</h5>
@@ -356,7 +370,7 @@
 													<div class="tech-row">
 														<span class="tech-badge csharp">C#</span>
 													</div>
-													<a href="pages/farming-game.html" class="btn btn-outline-primary">Open</a>
+													<a href="pages/farming-game.html" class="btn btn-outline-primary stretched-link" aria-label="Open Echoes of Lemnos">Open</a>
 												</div>
 										</div>
 								</div>
@@ -366,7 +380,7 @@
 
 	</main>
 
-	<footer class="site-footer bg-light py-4">
+	<footer id="contact" class="site-footer bg-light py-4">
 		<div class="container">
 			<h3 class="mb-4">Contacts</h3>
 			<div class="row align-items-center">
@@ -382,7 +396,7 @@
 	</footer>
 
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-	<script src="assets/js/script.js"></script>
+	<script src="assets/js/portfolio.js?v=3"></script>
 </body>
 
 </html>
