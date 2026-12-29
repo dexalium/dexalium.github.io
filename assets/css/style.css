@@ -713,41 +713,19 @@ html, body { overflow-x: clip; }
 }
 .portfolio-skill-card h3 .bi { color: var(--yellow); }
 .portfolio-skill-card p { margin-bottom: 0.85rem; }
-.portfolio-skill-tags, .portfolio-skill-projects {
+.portfolio-skill-tags {
     display: flex;
     flex-wrap: wrap;
     gap: 0.35rem 0.55rem;
     padding: 0;
     list-style: none;
+    margin: auto 0 0;
 }
-.portfolio-skill-tags { margin: 0 0 0.65rem; }
 .portfolio-skill-tags li {
     padding: 0.18rem 0.45rem;
     background: rgba(255, 255, 255, 0.13);
     color: #fff;
     font-size: 0.8rem;
-}
-.portfolio-skill-projects {
-    margin: auto 0 0;
-    padding-top: 0.45rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.3);
-}
-.portfolio-skill-projects a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.35rem;
-    min-height: 44px;
-    color: #fff;
-    font-size: 0.9rem;
-    font-weight: 650;
-    text-underline-offset: 0.2em;
-}
-.portfolio-skill-projects a:hover,
-.portfolio-skill-projects a:focus-visible { color: var(--yellow); }
-.portfolio-skill-projects a:focus-visible {
-    outline: 2px solid var(--yellow);
-    outline-offset: 3px;
 }
 
 .hero > .container > *,
