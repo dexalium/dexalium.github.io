@@ -546,7 +546,23 @@ footer{ background:transparent; color:var(--muted); }
     font-size: calc(var(--mark-size) * 0.88);
     line-height: 1;
 }
-.professional-card .card-img-top { object-position: left top; }
+.professional-card .card-img-top { object-position: var(--cover-position, center); }
+.professional-project .project-hero { background-position: var(--cover-position, center); }
+.project-cover-credit {
+    position: absolute;
+    bottom: 0.75rem;
+    right: 0.75rem;
+    max-width: calc(100% - 1.5rem);
+    padding: 0.4rem 0.65rem;
+    background: rgba(0, 0, 0, 0.62);
+    color: #fff;
+    font-size: 0.75rem;
+    text-decoration: none;
+}
+.project-cover-credit:hover, .project-cover-credit:focus-visible {
+    color: #fff;
+    text-decoration: underline;
+}
 .professional-card .card-content {
     background: linear-gradient(180deg, transparent 15%, rgba(0, 0, 0, 0.86) 65%);
 }
