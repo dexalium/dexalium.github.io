@@ -3,86 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sportify — Project</title>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png">
-  <link rel="manifest" href="../assets/favicon/site.webmanifest">
-  <link rel="shortcut icon" href="../assets/favicon/favicon.ico">
-  <meta name="theme-color" content="#702963">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Sportify | Gabriello</title>
+  <meta name="description" content="Sports matching, profiles, and open-play discovery.">
+  <meta name="theme-color" content="#faf8f4">
+  <link rel="canonical" href="https://dexalium.github.io/pages/sportify.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sportify | Gabriello">
+  <meta property="og:description" content="Sports matching, profiles, and open-play discovery.">
+  <meta property="og:url" content="https://dexalium.github.io/pages/sportify.html">
+  <meta property="og:image" content="https://dexalium.github.io/assets/images/social/sportify.jpg">
+  <meta property="og:image:alt" content="Sportify project preview">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" href="../assets/favicon/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750&amp;family=Source+Serif+4:wght@500;600;650;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/portfolio.css?v=1">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="../assets/js/portfolio.js?v=1"></script>
 </head>
-<body class="no-underline">
-
-  <nav class="navbar navbar-dark bg-primary sticky">
-    <div class="container-fluid px-3">
-      <a class="navbar-link-home" href="../index.html#home" title="Home">
-        <i class="bi bi-house-fill" aria-hidden="true"></i>
-        <span class="visually-hidden">Home</span>
-      </a>
-
-      <button class="btn btn-light d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu">
-        <i class="bi bi-list" aria-hidden="true"></i>
-      </button>
-
-      <div class="navbar-brand-center fw-bold">Το Χαρτοφυλάκιό μου</div>
-
-      <div class="navbar-socials-right d-none d-lg-flex align-items-center">
-        <a class="nav-social text-decoration-none" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
-          <i class="bi bi-linkedin" aria-hidden="true"></i>
-          <span class="visually-hidden">LinkedIn</span>
-        </a>
-        <a class="nav-social text-decoration-none" href="https://github.com/dexalium" target="_blank" rel="noopener">
-          <i class="bi bi-github" aria-hidden="true"></i>
-          <span class="visually-hidden">GitHub</span>
-        </a>
-        <a class="nav-social text-decoration-none" href="https://instagram.com/gabriellosb" target="_blank" rel="noopener">
-          <i class="bi bi-instagram" aria-hidden="true"></i>
-          <span class="visually-hidden">Instagram</span>
-        </a>
-      </div>
-
-      <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
-        <div class="offcanvas-header">
-          <div class="offcanvas-brand">Το Χαρτοφυλάκιό μου</div>
-          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-        </div>
-        <div class="offcanvas-body">
-          <div class="d-flex flex-column gap-2">
-            <a class="offcanvas-social d-flex align-items-center gap-2" href="../index.html">
-              <i class="bi bi-arrow-left" aria-hidden="true"></i>
-              <span>Back to Home</span>
-            </a>
-            <a class="offcanvas-social d-flex align-items-center gap-2" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
-              <i class="bi bi-linkedin" aria-hidden="true"></i>
-              <span>LinkedIn</span>
-            </a>
-            <a class="offcanvas-social d-flex align-items-center gap-2" href="https://github.com/dexalium" target="_blank" rel="noopener">
-              <i class="bi bi-github" aria-hidden="true"></i>
-              <span>GitHub</span>
-            </a>
-            <a class="offcanvas-social d-flex align-items-center gap-2" href="https://instagram.com/gabriellosb" target="_blank" rel="noopener">
-              <i class="bi bi-instagram" aria-hidden="true"></i>
-              <span>Instagram</span>
-            </a>
-          </div>
-        </div>
-      </div>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">G</span> Gabriello</a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav-links" aria-label="Main navigation">
+      <a href="../index.html#projects">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../documents/CV%20Gabriello%20Sabian%20Breyken%20Bangun.pdf">Résumé</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap project-main">
+  <header class="project-intro">
+    <div><a class="back-link" href="../index.html#academic">← Academic work</a>
+      <p class="eyebrow">Academic project</p>
+      <h1>Sportify</h1><p class="lead-copy">Sports matching, profiles, and open-play discovery.</p>
     </div>
-  </nav>
-
-  <header class="project-hero text-center text-white d-flex align-items-center" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.68), rgba(0,0,0,0.58)), url('../assets/images/sportify/sp-project-image-banner.png');">
-    <div class="container">
-      <h1 class="display-4">Sportify</h1>
-      <p class="lead mb-4">A sports matching and social networking platform designed to connect users by interest and skill level, with a focus on simple, intuitive interactions and approachable user flows.</p>
-      <a class="btn btn-lg btn-light" href="https://github.com/oliviajoanna/sportify" target="_blank" rel="noopener">View Source</a>
-    </div>
+    <figure class="project-visual"><img src="../assets/images/work/sportify.webp" alt="Sportify project preview" decoding="async"></figure>
   </header>
 
-  <main class="container project-main">
     <section class="project-section mb-5">
       <h2>Overview</h2>
       <p>Sportify is a platform that pairs users with similar sports interests and skill levels. It was built to explore social matching flows, profile discovery, and an approachable interface for organizing recreational sports connections in a simple and engaging way.</p>
@@ -148,13 +115,13 @@
       <h2>Challenges &amp; Solutions</h2>
       <div class="row g-4">
         <div class="col-md-6">
-          <h5>Challenge</h5>
+          <h3>Challenge</h3>
           <p>Creating a matching flow that felt intuitive and easy to scan.</p>
           <h6>Solution</h6>
           <p>Built clear profile summaries and simplified actions so users could quickly find compatible sports partners.</p>
         </div>
         <div class="col-md-6">
-          <h5>Challenge</h5>
+          <h3>Challenge</h3>
           <p>Balancing social features with a lightweight interface.</p>
           <h6>Solution</h6>
           <p>Prioritized core match-making interactions and kept additional elements in secondary sections.</p>
@@ -168,77 +135,77 @@
         <div class="carousel-inner">
           <div class="carousel-item active">
             <div class="gallery-slide">
-              <video class="gallery-slide-img" controls playsinline preload="metadata" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Login video">
+              <video class="gallery-slide-img" controls playsinline preload="none" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Login video">
                 <source src="../assets/videos/sp-login.mp4" type="video/mp4">
               </video>
               <div class="gallery-slide-caption">
-                <h5 class="gallery-slide-title">Login Flow</h5>
+                <h3 class="gallery-slide-title">Login Flow</h3>
                 <p class="gallery-slide-text">The login interface was designed to be clean and straightforward, allowing users to quickly access their accounts.</p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
             <div class="gallery-slide">
-              <video class="gallery-slide-img" controls playsinline preload="metadata" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Sign Up video">
+              <video class="gallery-slide-img" controls playsinline preload="none" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Sign Up video">
                 <source src="../assets/videos/sp-sign-up-and-set-up.mp4" type="video/mp4">
               </video>
               <div class="gallery-slide-caption">
-                <h5 class="gallery-slide-title">Sign Up &amp; Settings</h5>
+                <h3 class="gallery-slide-title">Sign Up &amp; Settings</h3>
                 <p class="gallery-slide-text">The onboarding process guides new users through profile creation and preference settings.</p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
             <div class="gallery-slide">
-              <video class="gallery-slide-img" controls playsinline preload="metadata" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Onboarding video">
+              <video class="gallery-slide-img" controls playsinline preload="none" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Onboarding video">
                 <source src="../assets/videos/sp-onboarding.mp4" type="video/mp4">
               </video>
               <div class="gallery-slide-caption">
-                <h5 class="gallery-slide-title">Onboarding Experience</h5>
+                <h3 class="gallery-slide-title">Onboarding Experience</h3>
                 <p class="gallery-slide-text">New users are introduced to the platform through a smooth and intuitive onboarding flow.</p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
             <div class="gallery-slide">
-              <video class="gallery-slide-img" controls playsinline preload="metadata" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Dashboard video">
+              <video class="gallery-slide-img" controls playsinline preload="none" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Dashboard video">
                 <source src="../assets/videos/sp-dashboard.mp4" type="video/mp4">
               </video>
               <div class="gallery-slide-caption">
-                <h5 class="gallery-slide-title">Dashboard</h5>
+                <h3 class="gallery-slide-title">Dashboard</h3>
                 <p class="gallery-slide-text">The dashboard provides a centralized view of matches, activities, and social interactions.</p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
             <div class="gallery-slide">
-              <video class="gallery-slide-img" controls playsinline preload="metadata" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Open Play video">
+              <video class="gallery-slide-img" controls playsinline preload="none" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Open Play video">
                 <source src="../assets/videos/sp-open-play.mp4" type="video/mp4">
               </video>
               <div class="gallery-slide-caption">
-                <h5 class="gallery-slide-title">Open Play</h5>
+                <h3 class="gallery-slide-title">Open Play</h3>
                 <p class="gallery-slide-text">Users can discover and join open play sessions based on their interests and location.</p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
             <div class="gallery-slide">
-              <video class="gallery-slide-img" controls playsinline preload="metadata" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Socials video">
+              <video class="gallery-slide-img" controls playsinline preload="none" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Socials video">
                 <source src="../assets/videos/sp-socials.mp4" type="video/mp4">
               </video>
               <div class="gallery-slide-caption">
-                <h5 class="gallery-slide-title">Social Features</h5>
+                <h3 class="gallery-slide-title">Social Features</h3>
                 <p class="gallery-slide-text">Social interactions are designed to be seamless, encouraging users to connect and engage with others.</p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
             <div class="gallery-slide">
-              <video class="gallery-slide-img" controls playsinline preload="metadata" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Reviews video">
+              <video class="gallery-slide-img" controls playsinline preload="none" poster="../assets/images/sportify/sp-project-image-banner.png" aria-label="Sportify Reviews video">
                 <source src="../assets/videos/sp-reviews.mp4" type="video/mp4">
               </video>
               <div class="gallery-slide-caption">
-                <h5 class="gallery-slide-title">Reviews &amp; Feedback</h5>
+                <h3 class="gallery-slide-title">Reviews &amp; Feedback</h3>
                 <p class="gallery-slide-text">Users can leave reviews and ratings, building trust within the community.</p>
               </div>
             </div>
@@ -273,26 +240,23 @@
 
     <nav class="project-nav d-flex flex-column flex-md-row justify-content-between gap-2 mb-5">
       <a href="clothing-retail.html" class="btn btn-outline-primary btn-resume">← Previous Project</a>
-      <a href="../index.html#projects" class="btn btn-outline-primary btn-resume">Back to Home</a>
+      <a href="../index.html#academic" class="btn btn-outline-primary btn-resume">Back to Home</a>
       <a href="farming-game.html" class="btn btn-outline-primary btn-resume">Next Project →</a>
     </nav>
-  </main>
 
-  <footer class="site-footer bg-light py-4">
-    <div class="container">
-      <h3 class="mb-4">Contacts</h2>
-      <div class="row align-items-center">
-        <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
-          <strong>Email:</strong> <a href="mailto:ellosabianta@gmail.com">ellosabianta@gmail.com</a> <br>
-          <strong>Phone:</strong> <span>+62 813-9596-898</span> <br>
-          <strong>University:</strong> <span>Pelita Harapan University</span>
-        </div>
-      </div>
-      <div class="text-center mt-3 text-muted">© 2026 Gabriello Sabian Breyken Bangun</div>
+</main>
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="footer-links">
+      <a href="mailto:ellosabianta@gmail.com">ellosabianta@gmail.com</a>
+      <a href="tel:+628139596898">+62 813-9596-898</a>
+      <a href="https://linkedin.com/in/gabriello-bangun">LinkedIn</a>
+      <a href="https://github.com/dexalium">GitHub</a>
+      <a href="../documents/CV%20Gabriello%20Sabian%20Breyken%20Bangun.pdf">Résumé</a>
     </div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="../assets/js/script.js"></script>
+    <p>© Gabriello Sabian Breyken Bangun</p>
+  </div>
+</footer>
 </body>
 </html>

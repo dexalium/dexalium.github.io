@@ -1,320 +1,153 @@
 <!doctype html>
 <html lang="en">
-	<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Ello — Portfolio</title>
-	<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-	<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
-	<link rel="manifest" href="assets/favicon/site.webmanifest">
-	<link rel="shortcut icon" href="assets/favicon/favicon.ico">
-	<meta name="theme-color" content="#702963">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-	<link rel="stylesheet" href="assets/css/style.css">
-	</head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriello Bangun | Software Portfolio</title>
+  <meta name="description" content="Selected work by Gabriello Bangun across employee training, hotel operations, and event software.">
+  <meta name="theme-color" content="#faf8f4">
+  <link rel="canonical" href="https://dexalium.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gabriello Bangun | Software Portfolio">
+  <meta property="og:description" content="Selected work by Gabriello Bangun across employee training, hotel operations, and event software.">
+  <meta property="og:url" content="https://dexalium.github.io/">
+  <meta property="og:image" content="https://dexalium.github.io/assets/images/social/index.jpg">
+  <meta property="og:image:alt" content="LearnFlo Course Studio showing the outline of a QA course">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750&amp;family=Source+Serif+4:wght@500;600;650;700&amp;display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=1">
+
+  <script defer src="assets/js/portfolio.js?v=1"></script>
+</head>
 <body>
-
-	<nav class="navbar navbar-dark bg-primary sticky-top">
-		<div class="container-fluid px-3">
-			<a class="navbar-link-home" href="#home" title="Home">
-				<i class="bi bi-house-fill" aria-hidden="true"></i>
-				<span class="visually-hidden">Home</span>
-			</a>
-
-			<!-- Mobile toggler: visible on small screens -->
-			<button class="btn btn-light d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu">
-				<i class="bi bi-list" aria-hidden="true"></i>
-			</button>
-
-			<div class="navbar-brand-center fw-bold">Το Χαρτοφυλάκιό μου</div>
-
-			<!-- Desktop social icons (hidden on small screens) -->
-			<div class="navbar-socials-right d-none d-lg-flex align-items-center">
-				<a class="nav-social text-decoration-none" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
-					<i class="bi bi-linkedin" aria-hidden="true"></i>
-					<span class="visually-hidden">LinkedIn</span>
-				</a>
-				<a class="nav-social text-decoration-none" href="https://github.com/dexalium" target="_blank" rel="noopener">
-					<i class="bi bi-github" aria-hidden="true"></i>
-					<span class="visually-hidden">GitHub</span>
-				</a>
-				<a class="nav-social text-decoration-none" href="https://instagram.com/gabriellosb" target="_blank" rel="noopener">
-					<i class="bi bi-instagram" aria-hidden="true"></i>
-					<span class="visually-hidden">Instagram</span>
-				</a>
-			</div>
-
-			<!-- Offcanvas mobile menu -->
-			<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
-				<div class="offcanvas-header">
-					<div class="offcanvas-brand">Το Χαρτοφυλάκιό μου</div>
-					<button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-				</div>
-				<div class="offcanvas-body">
-					<div class="d-flex flex-column gap-2">
-						<a class="offcanvas-social d-flex align-items-center gap-2" href="https://linkedin.com/in/gabriello-bangun" target="_blank" rel="noopener">
-							<i class="bi bi-linkedin" aria-hidden="true"></i>
-							<span>LinkedIn</span>
-						</a>
-						<a class="offcanvas-social d-flex align-items-center gap-2" href="https://github.com/dexalium" target="_blank" rel="noopener">
-							<i class="bi bi-github" aria-hidden="true"></i>
-							<span>GitHub</span>
-						</a>
-						<a class="offcanvas-social d-flex align-items-center gap-2" href="https://instagram.com/gabriellosb" target="_blank" rel="noopener">
-							<i class="bi bi-instagram" aria-hidden="true"></i>
-							<span>Instagram</span>
-						</a>
-				</div>
-			</div>
-
-		</div>
-	</nav>
-
-	<header id="home" class="hero text-center text-white d-flex align-items-center">
-		<div class="container">
-			<h1 class="display-4">Hello, I'm Gabriello</h1>
-			<p class="lead mb-4">Information Systems student focused on software development, UI/UX design, and digital solutions.</p>
-			<p><a href="#projects" class="btn btn-lg btn-light">View Projects</a></p>
-		</div>
-	</header>
-
-	<main class="container">
-
-		<section id="about" class="page-section">
-			<div class="row gy-4 align-items-start">
-				<div class="col-lg-6">
-					<h2 class="mb-3">About</h2>
-					<p>Information Systems undergraduate at Pelita Harapan University with a foundation in software development, object-oriented programming, database design and manipulation, web development, UI/UX design, and cybersecurity. Experienced in applying design thinking, developing academic software projects, and collaborating using software development and project management methodologies. Passionate about continuously learning, improving technical skills, and developing digital solutions.</p>
-					<p class="mb-0">Currently exploring clean, accessible interfaces backed by database-driven systems and modern web architecture. I'm driven by the intersection of technical depth and user-centered design, seeking to build scalable systems that solve real problems while maintaining exceptional user experiences.</p>
-				</div>
-				<div class="col-lg-6">
-					<div class="skill-summary p-4 h-100">
-						<h5 class="mb-3">Core strengths</h5>
-						<div class="skill-summary-item">
-							<i class="bi bi-laptop skill-summary-icon" aria-hidden="true"></i>
-							<span>Software Development</span>
-						</div>
-						<div class="skill-summary-item">
-							<i class="bi bi-globe skill-summary-icon" aria-hidden="true"></i>
-							<span>Web Development</span>
-						</div>
-						<div class="skill-summary-item">
-							<i class="bi bi-palette skill-summary-icon" aria-hidden="true"></i>
-							<span>UI/UX Design</span>
-						</div>
-						<div class="skill-summary-item">
-							<i class="bi bi-server skill-summary-icon" aria-hidden="true"></i>
-							<span>Database Architecture</span>
-						</div>
-						<div class="skill-summary-item">
-							<i class="bi bi-lightbulb skill-summary-icon" aria-hidden="true"></i>
-							<span>Problem Solving</span>
-						</div>
-						<div class="skill-summary-item">
-							<i class="bi bi-people skill-summary-icon" aria-hidden="true"></i>
-							<span>Team Collaboration</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section id="skills" class="page-section">
-			<h2 class="mb-3">Skills</h2>
-			<div class="row g-3">
-				<div class="col-md-6 col-xl-4">
-					<div class="skill-card p-4 h-100">
-						<h5><i class="bi bi-code-slash"></i>Programming & Web</h5>
-						<p class="skill-list mb-0">C#, PHP, JavaScript, HTML5, CSS3, Bootstrap, Responsive Web Design, Object-Oriented Programming</p>
-					</div>
-				</div>
-				<div class="col-md-6 col-xl-4">
-					<div class="skill-card p-4 h-100">
-						<h5><i class="bi bi-server"></i>Database</h5>
-						<p class="skill-list mb-0">SQL, MySQL, Relational Database Design, Database Normalization, CRUD Operations</p>
-					</div>
-				</div>
-				<div class="col-md-6 col-xl-4">
-					<div class="skill-card p-4 h-100">
-						<h5><i class="bi bi-palette"></i>UI/UX</h5>
-						<p class="skill-list mb-0">Design Thinking, User Research, User Flow Design, Wireframing, Interface Design</p>
-					</div>
-				</div>
-				<div class="col-md-6 col-xl-4">
-					<div class="skill-card p-4 h-100">
-						<h5><i class="bi bi-diagram-3"></i>Systems & Methodologies</h5>
-						<p class="skill-list mb-0">Information Systems, SDLC, Agile &amp; Scrum, Waterfall, Computer Networking, Kali Linux, Docker Networking</p>
-					</div>
-				</div>
-				<div class="col-md-6 col-xl-4">
-					<div class="skill-card p-4 h-100">
-						<h5><i class="bi bi-tools"></i>Tools & Technologies</h5>
-						<p class="skill-list mb-0">Visual Studio, Visual Studio Code, Git &amp; GitHub, Docker, Figma, Apache</p>
-					</div>
-				</div>
-				<div class="col-md-6 col-xl-4">
-					<div class="skill-card p-4 h-100">
-						<h5><i class="bi bi-people"></i>Soft Skills</h5>
-						<p class="skill-list mb-0">Leadership, Team Collaboration, Problem Solving, Communication, Project Management, Critical Thinking, Adaptability</p>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section id="experience" class="page-section">
-			<h2 class="mb-4">Experience</h2>
-			<div class="timeline">
-
-				<div class="timeline-item">
-					<div class="timeline-dot"></div>
-					<div class="timeline-card skill-card p-4">
-						<h6 class="timeline-date">Jul 2025 – Jul 2026 · 1 yr 1 mo</h6>
-						<h5><i class="bi bi-people-fill"></i>Information Systems Student Development Coordinator</h5>
-						<p class="timeline-org mb-1">Himpunan Mahasiswa Program Studi Sistem Informasi (HMPSSI) UPH · Seasonal</p>
-						<p class="timeline-location mb-2"><i class="bi bi-geo-alt"></i> Tangerang, Banten, Indonesia · Hybrid</p>
-						<p class="skill-list mb-2">Coordinated tutoring events for underclassmen, hosted a webinar/talkshow, and collaborated to host an academic showcase event.</p>
-						<div class="skill-pill-row">
-							<span class="skill-pill">Skill Development</span>
-							<span class="skill-pill">Team Collaboration</span>
-							<span class="skill-pill">Leadership</span>
-						</div>
-					</div>
-				</div>
-
-				<div class="timeline-item">
-					<div class="timeline-dot"></div>
-					<div class="timeline-card skill-card p-4">
-						<h6 class="timeline-date">Apr 2024 – May 2024 · 2 mos</h6>
-						<h5><i class="bi bi-file-earmark-text"></i>Document Clerk</h5>
-						<p class="timeline-org mb-1">ISS Indonesia · Internship</p>
-						<p class="timeline-location mb-2"><i class="bi bi-geo-alt"></i> South Jakarta, Jakarta, Indonesia · On-site</p>
-						<p class="skill-list mb-2">Gained hands-on experience in drafting, reviewing, and managing documents during a high school internship at ISS Indonesia.</p>
-						<div class="skill-pill-row">
-							<span class="skill-pill">Document Drafting</span>
-							<span class="skill-pill">Document Review</span>
-						</div>
-					</div>
-				</div>
-
-				<div class="timeline-item">
-					<div class="timeline-dot"></div>
-					<div class="timeline-card skill-card p-4">
-						<h6 class="timeline-date">Jun 2023 – Jul 2023 · 2 mos</h6>
-						<h5><i class="bi bi-brush"></i>Graphic Designer</h5>
-						<p class="timeline-org mb-1">PT. Sariling · Internship</p>
-						<p class="timeline-location mb-2"><i class="bi bi-geo-alt"></i> Tangerang, Banten, Indonesia · On-site</p>
-						<p class="skill-list mb-2">Developed skills in graphic design for social media outreach during a high school internship at PT. Sariling.</p>
-						<div class="skill-pill-row">
-							<span class="skill-pill">Image Design</span>
-							<span class="skill-pill">Graphic Design Software</span>
-						</div>
-					</div>
-				</div>
-
-			</div>
-		</section>
-
-		<section id="projects" class="page-section">
-			<h2 class="mb-4">Academic Projects</h2>
-			<div class="row g-0">
-
-								<div class="col-12 col-md-6 col-lg-6 p-0">
-										<div class="card project-card h-100">
-												<img src="assets/images/neru-meru/nm-project-card-image.jpg" class="card-img-top" alt="Neru Meru">
-												<div class="card-overlay">
-													<img src="assets/images/neru-meru/nm-logo.png" class="overlay-logo" alt="Neru Meru logo">
-												</div>
-												<div class="card-content">
-													<h5 class="card-title">Neru Meru E-commerce</h5>
-													<p class="card-text">Responsive front-end e-commerce site for pet products, built with Bootstrap and JavaScript; focuses on clean product layouts, accessible navigation, and a smooth shopping flow.</p>
-													<div class="tech-row">
-														<span class="tech-badge html">HTML</span>
-														<span class="tech-badge css">CSS</span>
-														<span class="tech-badge js">JavaScript</span>
-													</div>
-													<a href="pages/neru-meru.html" class="btn btn-outline-primary">Open</a>
-												</div>
-										</div>
-								</div>
-
-								<div class="col-12 col-md-6 col-lg-6 p-0">
-										<div class="card project-card h-100">
-												<img src="assets/images/fashion-store/fs-project-banner-image.png" class="card-img-top" alt="Clothing Retail">
-												<div class="card-overlay">
-													<img src="assets/images/fashion-store/fs-logo.png" class="overlay-logo" alt="Fashion Store logo">
-												</div>
-												<div class="card-content">
-													<h5 class="card-title">Clothing Retail Website</h5>
-													<p class="card-text">Dynamic PHP-based clothing retail application backed by a relational database; includes secure CRUD interfaces for product and order management and server-side rendering for catalog pages.</p>
-													<div class="tech-row">
-														<span class="tech-badge php">PHP</span>
-														<span class="tech-badge mysql">MySQL</span>
-													</div>
-													<a href="pages/clothing-retail.html" class="btn btn-outline-primary">Open</a>
-												</div>
-										</div>
-								</div>
-
-								<div class="col-12 col-md-6 col-lg-6 p-0">
-										<div class="card project-card h-100">
-												<img src="assets/images/sportify/sp-project-image-banner.png" class="card-img-top" alt="Sportify">
-												<div class="card-overlay">
-													<img src="assets/images/sportify/sp-logo.png" class="overlay-logo" alt="Sportify logo">
-												</div>
-												<div class="card-content">
-													<h5 class="card-title">Sportify</h5>
-													<p class="card-text">Sports matching and social networking platform that connects users by interests and skill level, offering profiles, match suggestions, and lightweight social features designed for simple, intuitive interactions.</p>
-													<div class="tech-row">
-														<span class="tech-badge php">PHP</span>
-														<span class="tech-badge mysql">MySQL</span>
-													</div>
-													<a href="pages/sportify.html" class="btn btn-outline-primary">Open</a>
-												</div>
-										</div>
-								</div>
-
-								<div class="col-12 col-md-6 col-lg-6 p-0">
-										<div class="card project-card h-100">
-												<img src="assets/images/echoes-of-lemnos/el-project-image-banner.png" class="card-img-top" alt="Farming Game">
-												<div class="card-overlay">
-													<img src="assets/images/echoes-of-lemnos/el-logo.png" class="overlay-logo" alt="Farming Game logo">
-												</div>
-												<div class="card-content">
-													<h5 class="card-title">Echoes of Lemnos</h5>
-													<p class="card-text">Object-oriented farming simulation demonstrating encapsulation and inheritance, with a JSON save/load system, an in-game economy, and expandable gameplay mechanics for experimentation.</p>
-													<div class="tech-row">
-														<span class="tech-badge csharp">C#</span>
-													</div>
-													<a href="pages/farming-game.html" class="btn btn-outline-primary">Open</a>
-												</div>
-										</div>
-								</div>
-
-			</div>
-		</section>
-
-	</main>
-
-	<footer class="site-footer bg-light py-4">
-		<div class="container">
-			<h3 class="mb-4">Contacts</h2>
-			<div class="row align-items-center">
-				<div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
-					<strong>Email:</strong> <a href="mailto:ellosabianta@gmail.com" id="email-placeholder">ellosabianta@gmail.com</a> <br>
-					<strong>Phone:</strong> <span id="phone-placeholder">+62 813-9596-898</span> <br>
-					<strong>University:</strong> <span id="uni-placeholder">Pelita Harapan University</span>
-				</div>
-			</div>
-			<div class="text-center mt-3 text-muted">© 2026 Gabriello Sabian Breyken Bangun</div>
-		</div>
-	</footer>
-
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-	<script src="assets/js/script.js"></script>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">G</span> Gabriello</a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav-links" aria-label="Main navigation">
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a href="documents/CV%20Gabriello%20Sabian%20Breyken%20Bangun.pdf">Résumé</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section id="home" class="wrap hero" aria-labelledby="home-heading">
+    <div>
+      <p class="eyebrow">Software development · Indonesia</p>
+      <h1 id="home-heading">Hi, I’m <span>Gabriello.</span></h1>
+      <p class="lead-copy">I build web and mobile software for employee training, hotel operations, and live events.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects">View my work <span aria-hidden="true">&nbsp;↓</span></a>
+        <a class="button" href="documents/CV%20Gabriello%20Sabian%20Breyken%20Bangun.pdf">View résumé</a>
+      </div>
+    </div>
+    <figure class="hero-media">
+      <div class="hero-frame">
+        <img class="desktop" src="assets/images/work/learnflo-studio.webp" alt="LearnFlo Course Studio on desktop" loading="eager" decoding="async">
+        <img class="phone" src="assets/images/work/learnflo-learner.webp" alt="LearnFlo learner course view on mobile" loading="eager" decoding="async">
+      </div>
+      <figcaption>LearnFlo Course Studio and learner app, shown with demonstration data.</figcaption>
+    </figure>
+  </section>
+  <section id="projects" class="wrap section work-section" aria-labelledby="work-heading">
+    <div class="section-head"><h2 id="work-heading">Selected work</h2><p>Three projects from my time at Aryaduta.</p></div>
+    <article class="project-card feature">
+      <img class="" src="assets/images/work/learnflo-studio.webp" alt="LearnFlo Course Studio showing the outline of a QA course" loading="lazy" decoding="async">
+      <div class="card-body">
+        <p class="eyebrow">Employee training</p>
+        <h3>LearnFlo</h3>
+        <p>A learning platform where HR teams build and assign training, employees complete it, and administrators review progress.</p>
+        <p class="description">Course Studio, learner experience, reporting, and release QA.</p>
+        <a class="card-link" href="pages/learnflo.html">Explore LearnFlo <span aria-hidden="true">&nbsp;↗</span></a>
+      </div>
+    </article>
+    <div class="card-grid work-grid"><article class="project-card">
+      <img class="" src="assets/images/work/offersflo-brief.webp" alt="OffersFlo artwork request details with sample promotion data" loading="lazy" decoding="async">
+      <div class="card-body">
+        <p class="eyebrow">Hotel marketing operations</p>
+        <h3>OffersFlo</h3>
+        <p>A workspace for hotel teams to submit promotions, track approvals, and turn approved plans into artwork requests.</p>
+        <p class="description">Artwork request QA, tablet layouts, and file-format selection.</p>
+        <a class="card-link" href="pages/offersflo.html">Explore OffersFlo <span aria-hidden="true">&nbsp;↗</span></a>
+      </div>
+    </article><article class="project-card">
+      <img class="" src="assets/images/work/capflo-kiosk.webp" alt="CapFlo photo booth kiosk welcome screen" loading="lazy" decoding="async">
+      <div class="card-body">
+        <p class="eyebrow">Event photo booth</p>
+        <h3>CapFlo</h3>
+        <p>A photo booth that guides event guests through a themed group photo and helps staff manage and deliver the results.</p>
+        <p class="description">Photo booth workflow, capture and review, and delivery QA.</p>
+        <a class="card-link" href="pages/capflo.html">Explore CapFlo <span aria-hidden="true">&nbsp;↗</span></a>
+      </div>
+    </article></div>
+  </section>
+  <section id="about" class="wrap section about-section" aria-labelledby="about-heading">
+    <div class="about-grid">
+      <div>
+        <h2 id="about-heading">About me</h2>
+        <p>I study Information Systems at Pelita Harapan University. I enjoy working through the whole path from an everyday operational problem to an interface someone can actually use.</p>
+        <p>At Aryaduta, that meant working with hotel and HR workflows, testing changes on desktop and mobile, and writing handover materials people could use after launch.</p>
+      </div>
+      <div id="experience">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li><h3>Aryaduta</h3><p>Internship · 2026</p><p>Worked on <a href="pages/learnflo.html">LearnFlo</a>, <a href="pages/offersflo.html">OffersFlo</a>, and <a href="pages/capflo.html">CapFlo</a> across development, QA, and handover.</p></li>
+          <li><h3>HMPSSI UPH</h3><p>Jul 2025 – Jul 2026</p><p>Coordinated tutoring, hosted a webinar, and helped organize an academic showcase.</p></li>
+          <li><h3>ISS Indonesia</h3><p>Internship · Apr – May 2024</p><p>Drafted, reviewed, and managed documents.</p></li>
+          <li><h3>PT. Sariling</h3><p>Internship · Jun – Jul 2023</p><p>Designed graphics for social media outreach.</p></li>
+        </ol>
+      </div>
+    </div>
+    <h2 id="skills">Skills in practice</h2>
+    <div class="skill-grid">
+      <article><h3>Frontend</h3><p>React, TypeScript, Flutter, and responsive web design in <a href="pages/learnflo.html">LearnFlo</a> and <a href="pages/offersflo.html">OffersFlo</a>.</p></article>
+      <article><h3>Backend and data</h3><p>Python APIs and PostgreSQL in <a href="pages/learnflo.html">LearnFlo</a>. PHP and relational data in <a href="pages/clothing-retail.html">Clothing Retail</a>.</p></article>
+      <article><h3>Delivery and QA</h3><p>Browser testing, workflow documentation, and handover for <a href="pages/learnflo.html">LearnFlo</a> and event workflow checks for <a href="pages/capflo.html">CapFlo</a>.</p></article>
+    </div>
+  </section>
+  <section id="academic" class="wrap section work-section" aria-labelledby="academic-heading">
+    <div class="section-head"><h2 id="academic-heading">Academic work</h2></div>
+    <div class="card-grid academic-grid"><article class="project-card">
+      <img src="assets/images/work/neru-meru.webp" alt="Neru Meru storefront" loading="lazy" decoding="async">
+      <div class="card-body"><h3>Neru Meru</h3><p class="description">Responsive storefront and shopping flow for a pet-products retailer.</p>
+      <a class="card-link" href="pages/neru-meru.html">Explore Neru Meru <span aria-hidden="true">&nbsp;↗</span></a></div>
+    </article><article class="project-card">
+      <img src="assets/images/work/clothing-retail.webp" alt="Clothing Retail storefront" loading="lazy" decoding="async">
+      <div class="card-body"><h3>Clothing Retail</h3><p class="description">PHP and SQL storefront with product and order management.</p>
+      <a class="card-link" href="pages/clothing-retail.html">Explore Clothing Retail <span aria-hidden="true">&nbsp;↗</span></a></div>
+    </article><article class="project-card">
+      <img src="assets/images/work/sportify.webp" alt="Sportify project preview" loading="lazy" decoding="async">
+      <div class="card-body"><h3>Sportify</h3><p class="description">Sports matching, profiles, and open-play discovery.</p>
+      <a class="card-link" href="pages/sportify.html">Explore Sportify <span aria-hidden="true">&nbsp;↗</span></a></div>
+    </article><article class="project-card">
+      <img src="assets/images/work/farming-game.webp" alt="Farming Game project preview" loading="lazy" decoding="async">
+      <div class="card-body"><h3>Farming Game</h3><p class="description">Object-oriented farming simulation with a persistent game state.</p>
+      <a class="card-link" href="pages/farming-game.html">Explore Farming Game <span aria-hidden="true">&nbsp;↗</span></a></div>
+    </article></div>
+  </section>
+</main>
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="footer-links">
+      <a href="mailto:ellosabianta@gmail.com">ellosabianta@gmail.com</a>
+      <a href="tel:+628139596898">+62 813-9596-898</a>
+      <a href="https://linkedin.com/in/gabriello-bangun">LinkedIn</a>
+      <a href="https://github.com/dexalium">GitHub</a>
+      <a href="documents/CV%20Gabriello%20Sabian%20Breyken%20Bangun.pdf">Résumé</a>
+    </div>
+    <p>© Gabriello Sabian Breyken Bangun</p>
+  </div>
+</footer>
 </body>
-
 </html>
