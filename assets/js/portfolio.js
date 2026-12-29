@@ -1,35 +1,3 @@
-const header = document.querySelector('.site-header');
-const menuButton = header?.querySelector('.menu-toggle');
-const nav = header?.querySelector('.nav-links');
-
-if (menuButton && nav) {
-  const narrow = window.matchMedia('(max-width: 42rem)');
-  function updateMenu(open) {
-    nav.hidden = narrow.matches && !open;
-    menuButton.setAttribute('aria-expanded', String(narrow.matches && open));
-  }
-
-  header.dataset.menuReady = '';
-  updateMenu(false);
-  narrow.addEventListener('change', () => updateMenu(false));
-  menuButton.addEventListener('click', () => updateMenu(nav.hidden));
-  header.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
-      updateMenu(false);
-      menuButton.focus();
-    }
-  });
-  nav.querySelectorAll('a[href*="#"]').forEach((link) => link.addEventListener('click', () => {
-    if (!narrow.matches) return;
-    updateMenu(false);
-    const target = new URL(link.href);
-    if (target.pathname !== location.pathname) return;
-    const section = document.getElementById(target.hash.slice(1));
-    section?.setAttribute('tabindex', '-1');
-    section?.focus({ preventScroll: true });
-  }));
-}
-
 document.querySelectorAll('[data-walkthrough]').forEach((walkthrough) => {
   const panels = Array.from(walkthrough.querySelectorAll('.walkthrough-panel'));
   const tablist = document.createElement('div');
@@ -38,6 +6,7 @@ document.querySelectorAll('[data-walkthrough]').forEach((walkthrough) => {
   const tabs = panels.map((panel) => {
     const tab = document.createElement('button');
     tab.type = 'button';
+    tab.className = 'btn btn-outline-primary';
     tab.id = panel.id + '-tab';
     tab.textContent = panel.dataset.label;
     tab.setAttribute('role', 'tab');
